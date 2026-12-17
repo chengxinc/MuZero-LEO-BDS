@@ -7,8 +7,7 @@
 Official PyTorch implementation of:
 
 > **一种赋能智慧物流多式联运的北斗-低轨卫星互联网双系统协作自学习定位增强算法**  
-> *A Dual-System Collaborative Self-Learning Positioning Augmentation Algorithm Empowering Smart Logistics Multimodal Transport with BeiDou-LEO Satellite Internet*  
-> Journal of Chengdu University of Technology (Science & Technology Edition), 2025.
+> *A Dual-System Collaborative Self-Learning Positioning Augmentation Algorithm Empowering Smart Logistics Multimodal Transport with BeiDou-LEO Satellite Internet*
 
 ---
 
